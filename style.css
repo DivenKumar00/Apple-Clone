@@ -1,0 +1,467 @@
+/* GLOBAL */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #fff;
+}
+
+/* NAVIGATION BAR */
+#nav {
+    height: 48px;
+    background-color: #000;
+    color: rgba(255, 255, 255, 0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    top: 0;
+}
+
+#sub-nav {
+    height: inherit;
+    width: 65%;
+    margin: auto;
+}
+
+#sub-nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    font-size: 12px;
+    color: white;
+}
+
+#apple-logo svg,
+#apple-logo path {
+    fill: #fff;
+}
+
+#sub-nav ul li:hover {
+    cursor: pointer;
+    color: #fff;
+}
+
+#search svg path,
+#bag svg path {
+    fill: rgba(255, 255, 255, 0.8);
+}
+
+#search:hover svg path,
+#bag:hover svg path {
+    fill: #fff;
+}
+
+/* NAVBAR OFFER BAR */
+#sub-nav1 {
+    position: relative;
+    top: 48px;
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+    padding: 12px 0;
+    background-color: #1d1d1f;
+}
+
+#sub-nav1 p a {
+    text-decoration: none;
+    color: #2997ff;
+}
+
+#sub-nav1 p a:hover {
+    text-decoration: underline;
+}
+
+/* SECTION 1 */
+#section1 {
+    height: 82vh;
+    margin-top: 48px;
+    background-image: url(./Images/Img1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-top: 60px;
+    color: #fff;
+    text-align: center;
+}
+
+#section1 h2 {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+#section1 p {
+    font-size: 22px;
+}
+
+#section1 button {
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 17px;
+    border: none;
+    background-color: #0071e3;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section1 button:hover {
+    background-color: #0077ed;
+}
+
+#section1 button + button {
+    margin-left: 15px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section1 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* SECTION 2 */
+#section2 {
+    height: 82vh;
+    margin-top: 15px;
+    background-image: url(./Images/img2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-top: 50px;
+}
+
+#section2 h2 {
+    font-size: 50px;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+#section2 p {
+    font-size: 25px;
+    font-weight: 300;
+    color: #1d1d1f;
+    text-align: center;
+}
+
+#section2 button {
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 17px;
+    border: none;
+    background-color: #0071e3;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section2 button:hover {
+    background-color: #0077ed;
+}
+
+#section2 button + button {
+    margin-left: 15px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section2 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* SECTION 3 */
+#section3 {
+    height: 82vh;
+    margin-top: 15px;
+    background-image: url(./Images/Img5.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-top: 50px;
+}
+
+#section3 img {
+    max-width: 200px;
+    height: auto;
+}
+
+#section3 p {
+    font-size: 24px;
+    color: #1d1d1f;
+}
+
+#section3 button {
+    padding: 12px 22px;
+    border-radius: 50px;
+    font-size: 17px;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section3 button:hover {
+    background-color: #0077ed;
+}
+
+#section3 button + button {
+    margin-left: 15px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section3 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* SECTION 4 (Two Cards) */
+#section4 {
+    height: 60vh;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-top: 10px;
+}
+
+#section4 li {
+    flex: 1;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#section4 li:nth-child(1) {
+    background-image: url(./Images/Img3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#section4 li:nth-child(2) {
+    background-image: url(./Images/Img4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#section4 li:nth-child(2) img {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+#section4 h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+#section4 p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#section4 button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 50px;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section4 button:hover {
+    background-color: #0077ed;
+}
+
+#section4 button + button {
+    margin-left: 10px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section4 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* SECTION 5 */
+#section5 {
+    height: 60vh;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-top: 15px;
+}
+
+#section5 li {
+    flex: 1;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+}
+
+#section5 li:nth-child(1) {
+    background-image: url(./Images/Img8.jpg);
+}
+
+#section5 li:nth-child(2) {
+    background-image: url(./Images/Img9.jpg);
+}
+
+#section5 h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+#section5 p {
+    color: #fff;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#section5 button {
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section5 button:hover {
+    background-color: #0077ed;
+}
+
+#section5 button + button {
+    margin-left: 10px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section5 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* SECTION 6 */
+#section6 {
+    height: 60vh;
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#section6 li {
+    flex: 1;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+}
+
+#section6 li:nth-child(1) {
+    background-image: url(./Images/Img10.jpg);
+}
+
+#section6 li:nth-child(2) {
+    background-image: url(./Images/Img11.jpg);
+}
+
+#section6 li:nth-child(2) img {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+#section6 h2 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+#section6 p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#section6 button {
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: #0071e3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#section6 button:hover {
+    background-color: #0077ed;
+}
+
+#section6 button + button {
+    margin-left: 10px;
+    background-color: transparent;
+    border: 1px solid #0071e3;
+    color: #0071e3;
+}
+
+#section6 button + button:hover {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #sub-nav {
+        width: 95%;
+    }
+    
+    #sub-nav ul {
+        font-size: 10px;
+    }
+    
+    #section4,
+    #section5,
+    #section6 {
+        flex-direction: column;
+        height: auto;
+    }
+    
+    #section4 li,
+    #section5 li,
+    #section6 li {
+        min-height: 50vh;
+    }
+}
